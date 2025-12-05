@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Math Monsters Adventure</string>
+    <string name="home_title">Math Monsters Adventure</string>
+    <string name="play_button">PLAY</string>
+    <string name="parents_button">Parents</string>
+    <string name="world_map_title">World Map</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Region names -->
+    <string name="count_forest">Count Forest</string>
+    <string name="shape_canyon">Shape Canyon</string>
+    <string name="minus_marsh">Minus Marsh</string>
+    <string name="plus_prairie">Plus Prairie</string>
+    <string name="times_tower">Times Tower</string>
+    <string name="logic_lagoon">Logic Lagoon</string>
+    <string name="boss_mountain">Boss Mountain</string>
+    
+    <!-- Mini-game names -->
+    <string name="number_sorting">Number Sorting Waterfall</string>
+    <string name="monster_snack">Monster Snack Factory</string>
+    <string name="shape_detective">Shape Detective</string>
+    <string name="times_tower_run">Times Tower Run</string>
+    <string name="pattern_pirates">Pattern Pirates</string>
+    <string name="treasure_path">Treasure Path</string>
+    
+    <!-- Game instructions -->
+    <string name="sort_numbers">Sort the numbers!</string>
+    <string name="find_shapes">Find all the shapes!</string>
+    <string name="solve_problem">Solve the problem!</string>
+    <string name="complete_pattern">Complete the pattern!</string>
+    
+    <!-- Feedback -->
+    <string name="correct">Correct! 🎉</string>
+    <string name="try_again">Good try! Keep practicing!</string>
+    <string name="level_complete">Level Complete!</string>
+    <string name="stars_earned">Stars Earned:</string>
+    <string name="coins_earned">Coins Earned:</string>
+    
+    <!-- Parent dashboard -->
+    <string name="dashboard_title">Parent Dashboard</string>
+    <string name="progress_overview">Progress Overview</string>
+    <string name="strengths">Strengths</string>
+    <string name="areas_to_improve">Areas to Improve</string>
+    <string name="time_played">Time Played</string>
+    <string name="accuracy">Accuracy</string>
+    
+    <!-- Settings -->
+    <string name="calm_mode">Calm Mode (No Timers)</string>
+    <string name="sound_effects">Sound Effects</string>
+    <string name="music">Music</string>
+    <string name="voice_narration">Voice Narration</string>
+</resources>
